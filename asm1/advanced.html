@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <title>Google Advanced Search</title>
+        <link rel="stylesheet" href="styles.css">
+        <link rel="icon" type="image/x-icon" href="https://www.google.com/favicon.ico">
+    </head>
+    <body>
+        <div class="nav-links">
+            <a href="index.html">Google Search</a>
+            <a href="images.html">Images</a>
+        </div>
+        
+        <div class="advanced-title">Advanced Search</div>
+        <div class="horizontal-line"></div>
+
+        <form class="advanced-container" action="https://www.google.com/search" method="GET">
+            <div class="advanced-search">
+                <label>Find pages with...<br><strong>all these words:</strong></label>
+                <input type="text" name="as_q">
+                <div class="field-description">Type the important words: <span>tri-color rat terrier</span></div>
+            </div>
+            
+            <div class="advanced-search">
+                <label>Find pages with...<br><strong>this exact word or phrase:</strong></label>
+                <input type="text" name="as_epq">
+                <div class="field-description">Put exact words in quotes: <span>"rat terrier"</span></div>
+            </div>
+            
+            <div class="advanced-search">
+                <label>Find pages with...<br><strong>any of these words:</strong></label>
+                <input type="text" name="as_oq">
+                <div class="field-description">Type OR between all the words you want: <span>miniature OR standard</span></div>
+            </div>
+            
+            <div class="advanced-search">
+                <label>Find pages with...<br><strong>none of these words:</strong></label>
+                <input type="text" name="as_eq">
+                <div class="field-description">Put a minus sign just before words you don't want: <span>-rodent, -"Jack Russell"</span></div>
+            </div>
+            
+            <div class="advanced-button-container">
+                <input class="button advanced-button" type="submit" value="Advanced Search">
+            </div>
+        </form>
+
+    </body>
+</html>
